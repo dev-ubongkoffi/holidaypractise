@@ -1,33 +1,13 @@
-originalNumber = 5837
+divide_by_5 = 0
+divide_by_7 = 0
 
-number = originalNumber
+for count in range(1, 101):
 
-reversedNumber = 0
+    if count % 5 == 0:
+        divide_by_5 += 1
 
-count = 0
+    if count % 7 == 0:
+        divide_by_7 += 1
 
-while number > 0:
-
-    digit = number % 10
-
-    reversedNumber = reversedNumber * 10 + digit
-
-    number = number // 10
-
-    count += 1
-
-
-print(reversedNumber)
-
-if reversedNumber == originalNumber:
-
-    print("The number is a palindrome")
-
-else:
-
-    print("The number is not a palindrome")
-
-
-# system design
-# debugging
-# engineering judgement
+print("Numbers divisible by 5:", divide_by_5)
+print("Numbers divisible by 7:", divide_by_7)

@@ -1,33 +1,16 @@
-let originalNumber = 5837;
+let divideBy5 = 0;
+let divideBy7 = 0;
 
-let number = originalNumber;
+for (let count = 1; count <= 100; count++) {
 
-let reversedNumber = 0;
+    if (count % 5 === 0) {
+        divideBy5++;
+    }
 
-let count = 0;
-
-while (number > 0) {
-
-    let digit = number % 10;
-
-    reversedNumber = reversedNumber * 10 + digit;
-
-    number = Math.floor(number / 10);
-
-    count++;
-
+    if (count % 7 === 0) {
+        divideBy7++;
+    }
 }
 
-console.log(reversedNumber);
-
-if (reversedNumber === originalNumber) {
-
-    console.log("The number is a palindrome");
-
-} else {
-
-    console.log("The number is not a palindrome");
-
-}
-
-
+console.log("Numbers divisible by 5: " + divideBy5);
+console.log("Numbers divisible by 7: " + divideBy7);
